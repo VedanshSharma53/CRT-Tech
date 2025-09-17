@@ -1,0 +1,1028 @@
+{
+  "MCQ_Questions": {
+    "columns": [
+      "Subject",
+      "Question",
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D",
+      "Correct Answer",
+      "Explanation"
+    ],
+    "rows": [
+      {
+        "Subject": "Java",
+        "Question": "Which of these is not a feature of Java?",
+        "Option A": "Object-oriented",
+        "Option B": "Platform-independent",
+        "Option C": "Compiled",
+        "Option D": "Interpreted language",
+        "Correct Answer": "C",
+        "Explanation": "Java is compiled to bytecode, not directly to machine code, making it both compiled and interpreted"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which component of Java is responsible for running the compiled Java bytecode?",
+        "Option A": "JDK",
+        "Option B": "JVM",
+        "Option C": "JRE",
+        "Option D": "JIT",
+        "Correct Answer": "B",
+        "Explanation": "Java Virtual Machine (JVM) executes Java bytecode"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is the default value of a boolean variable in Java?",
+        "Option A": "true",
+        "Option B": "false",
+        "Option C": "0",
+        "Option D": "",
+        "Correct Answer": "B",
+        "Explanation": "Default value of boolean in Java is false"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which keyword is used to define a constant variable in Java?",
+        "Option A": "final",
+        "Option B": "static",
+        "Option C": "const",
+        "Option D": "immutable",
+        "Correct Answer": "A",
+        "Explanation": "final keyword makes a variable constant in Java"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is the range of the short data type in Java?",
+        "Option A": "-32768 to 32767",
+        "Option B": "-128 to 127",
+        "Option C": "-2147483648 to 2147483647",
+        "Option D": "0 to 65535",
+        "Correct Answer": "A",
+        "Explanation": "short is 16-bit signed integer with range -32768 to 32767"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What will be the output: int x = 5; int y = x++; System.out.println(y);",
+        "Option A": "5",
+        "Option B": "6",
+        "Option C": "Syntax Error",
+        "Option D": "None of the above",
+        "Correct Answer": "A",
+        "Explanation": "Post-increment (x++) returns original value then increments"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which access modifier provides the widest accessibility?",
+        "Option A": "private",
+        "Option B": "protected",
+        "Option C": "public",
+        "Option D": "default",
+        "Correct Answer": "C",
+        "Explanation": "public modifier allows access from anywhere"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is method overloading in Java?",
+        "Option A": "Same method name with different parameters",
+        "Option B": "Same method name with same parameters",
+        "Option C": "Different method names",
+        "Option D": "None of the above",
+        "Correct Answer": "A",
+        "Explanation": "Method overloading allows multiple methods with same name but different parameters"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which collection allows duplicate elements?",
+        "Option A": "Set",
+        "Option B": "List",
+        "Option C": "Map",
+        "Option D": "TreeSet",
+        "Correct Answer": "B",
+        "Explanation": "List interface allows duplicate elements"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is the parent class of all classes in Java?",
+        "Option A": "String",
+        "Option B": "Class",
+        "Option C": "Object",
+        "Option D": "Parent",
+        "Correct Answer": "C",
+        "Explanation": "Object class is the root of all classes in Java"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which exception is thrown when array index is out of bounds?",
+        "Option A": "ArrayException",
+        "Option B": "IndexOutOfBoundsException",
+        "Option C": "ArrayIndexOutOfBoundsException",
+        "Option D": "BoundsException",
+        "Correct Answer": "C",
+        "Explanation": "ArrayIndexOutOfBoundsException is thrown for invalid array indices"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is the difference between String and StringBuffer?",
+        "Option A": "String is mutable, StringBuffer is immutable",
+        "Option B": "String is immutable, StringBuffer is mutable",
+        "Option C": "Both are mutable",
+        "Option D": "Both are immutable",
+        "Correct Answer": "B",
+        "Explanation": "String is immutable while StringBuffer is mutable"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which keyword is used for inheritance in Java?",
+        "Option A": "inherits",
+        "Option B": "extends",
+        "Option C": "implements",
+        "Option D": "super",
+        "Correct Answer": "B",
+        "Explanation": "extends keyword is used for class inheritance"
+      },
+      {
+        "Subject": "Java",
+        "Question": "What is polymorphism in Java?",
+        "Option A": "One object, many forms",
+        "Option B": "Many objects, one form",
+        "Option C": "Single inheritance",
+        "Option D": "Multiple inheritance",
+        "Correct Answer": "A",
+        "Explanation": "Polymorphism allows one object to take many forms"
+      },
+      {
+        "Subject": "Java",
+        "Question": "Which loop executes at least once in Java?",
+        "Option A": "for loop",
+        "Option B": "while loop",
+        "Option C": "do-while loop",
+        "Option D": "enhanced for loop",
+        "Correct Answer": "C",
+        "Explanation": "do-while loop executes at least once before checking condition"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "What does MySQL primarily function as?",
+        "Option A": "A web server",
+        "Option B": "A database management system",
+        "Option C": "A programming language",
+        "Option D": "A browser",
+        "Correct Answer": "B",
+        "Explanation": "MySQL is a relational database management system"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "Which SQL statement is used to remove data from a MySQL database?",
+        "Option A": "DELETE",
+        "Option B": "REMOVE",
+        "Option C": "CLEAR",
+        "Option D": "ERASE",
+        "Correct Answer": "A",
+        "Explanation": "DELETE statement removes rows from tables"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "Which SQL clause is used to filter records returned from a SQL query?",
+        "Option A": "FROM",
+        "Option B": "WHERE",
+        "Option C": "SELECT",
+        "Option D": "ORDER BY",
+        "Correct Answer": "B",
+        "Explanation": "WHERE clause filters records based on conditions"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "What does the DISTINCT keyword do in a SQL query?",
+        "Option A": "Removes duplicates from results",
+        "Option B": "Creates a distinct file",
+        "Option C": "Orders results",
+        "Option D": "Counts rows",
+        "Correct Answer": "A",
+        "Explanation": "DISTINCT removes duplicate rows from result set"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "Which SQL statement is used to change data in an existing row?",
+        "Option A": "INSERT",
+        "Option B": "UPDATE",
+        "Option C": "ALTER",
+        "Option D": "CREATE",
+        "Correct Answer": "B",
+        "Explanation": "UPDATE statement modifies existing records"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "What is the default sort order of the ORDER BY statement in SQL?",
+        "Option A": "Ascending",
+        "Option B": "Descending",
+        "Option C": "Random",
+        "Option D": "Fixed",
+        "Correct Answer": "A",
+        "Explanation": "ORDER BY sorts in ascending order by default"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "Which data type in MySQL is used to store boolean values?",
+        "Option A": "TINYINT",
+        "Option B": "SMALLINT",
+        "Option C": "VARCHAR",
+        "Option D": "BOOLEAN",
+        "Correct Answer": "D",
+        "Explanation": "BOOLEAN or BOOL data type stores true/false values"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "What is the main difference between CHAR and VARCHAR data types in MySQL?",
+        "Option A": "CHAR stores binary data, VARCHAR does not",
+        "Option B": "CHAR has unlimited length, VARCHAR is limited",
+        "Option C": "CHAR is variable-length, VARCHAR is fixed-length",
+        "Option D": "CHAR is fixed-length, VARCHAR is variable-length",
+        "Correct Answer": "D",
+        "Explanation": "CHAR has fixed length while VARCHAR has variable length"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "Which SQL statement is used to read data from a database?",
+        "Option A": "SELECT",
+        "Option B": "INSERT",
+        "Option C": "UPDATE",
+        "Option D": "DELETE",
+        "Correct Answer": "A",
+        "Explanation": "SELECT statement retrieves data from database tables"
+      },
+      {
+        "Subject": "MySQL",
+        "Question": "What does the GROUP BY statement do in a SQL query?",
+        "Option A": "Groups data based on one or more columns",
+        "Option B": "Sorts the output",
+        "Option C": "Deletes groups of data",
+        "Option D": "Modifies data in a group",
+        "Correct Answer": "A",
+        "Explanation": "GROUP BY groups rows that have same values in specified columns"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "What is the time complexity of binary search?",
+        "Option A": "O(n)",
+        "Option B": "O(log n)",
+        "Option C": "O(n²)",
+        "Option D": "O(1)",
+        "Correct Answer": "B",
+        "Explanation": "Binary search divides search space in half each time, giving O(log n)"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "Which data structure follows LIFO principle?",
+        "Option A": "Queue",
+        "Option B": "Array",
+        "Option C": "Stack",
+        "Option D": "Tree",
+        "Correct Answer": "C",
+        "Explanation": "Stack follows Last In First Out (LIFO) principle"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "What is the worst-case time complexity of Quick Sort?",
+        "Option A": "O(n log n)",
+        "Option B": "O(n²)",
+        "Option C": "O(n)",
+        "Option D": "O(log n)",
+        "Correct Answer": "B",
+        "Explanation": "Quick sort worst case is O(n²) when pivot is always smallest/largest"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "Which sorting algorithm is stable?",
+        "Option A": "Quick Sort",
+        "Option B": "Heap Sort",
+        "Option C": "Merge Sort",
+        "Option D": "Selection Sort",
+        "Correct Answer": "C",
+        "Explanation": "Merge sort maintains relative order of equal elements (stable)"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "What is the space complexity of bubble sort?",
+        "Option A": "O(1)",
+        "Option B": "O(n)",
+        "Option C": "O(log n)",
+        "Option D": "O(n²)",
+        "Correct Answer": "A",
+        "Explanation": "Bubble sort uses constant extra space O(1)"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "Which data structure is used in BFS traversal?",
+        "Option A": "Stack",
+        "Option B": "Queue",
+        "Option C": "Array",
+        "Option D": "Tree",
+        "Correct Answer": "B",
+        "Explanation": "BFS uses queue to process nodes level by level"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "What is the minimum number of nodes in a binary tree of height h?",
+        "Option A": "h",
+        "Option B": "h + 1",
+        "Option C": "2^h",
+        "Option D": "2^h - 1",
+        "Correct Answer": "B",
+        "Explanation": "Minimum nodes in binary tree of height h is h + 1 (linear tree)"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "Which algorithm is used to find shortest path in weighted graph?",
+        "Option A": "BFS",
+        "Option B": "DFS",
+        "Option C": "Dijkstra",
+        "Option D": "Linear Search",
+        "Correct Answer": "C",
+        "Explanation": "Dijkstra algorithm finds shortest path in weighted graphs"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "What is the time complexity of inserting an element in a hash table (average case)?",
+        "Option A": "O(1)",
+        "Option B": "O(n)",
+        "Option C": "O(log n)",
+        "Option D": "O(n²)",
+        "Correct Answer": "A",
+        "Explanation": "Hash table insertion is O(1) on average with good hash function"
+      },
+      {
+        "Subject": "DSA",
+        "Question": "Which traversal of binary tree gives sorted order in BST?",
+        "Option A": "Preorder",
+        "Option B": "Inorder",
+        "Option C": "Postorder",
+        "Option D": "Level order",
+        "Correct Answer": "B",
+        "Explanation": "Inorder traversal of BST gives elements in sorted order"
+      },
+      {
+        "Subject": "OS",
+        "Question": "Which scheduling algorithm gives minimum average waiting time?",
+        "Option A": "FCFS",
+        "Option B": "SJF",
+        "Option C": "Round Robin",
+        "Option D": "Priority",
+        "Correct Answer": "B",
+        "Explanation": "Shortest Job First (SJF) gives minimum average waiting time"
+      },
+      {
+        "Subject": "OS",
+        "Question": "What is a deadlock in operating systems?",
+        "Option A": "Process termination",
+        "Option B": "Circular wait for resources",
+        "Option C": "Memory allocation failure",
+        "Option D": "CPU scheduling error",
+        "Correct Answer": "B",
+        "Explanation": "Deadlock occurs when processes wait for each other in circular fashion"
+      },
+      {
+        "Subject": "OS",
+        "Question": "Which memory management technique eliminates external fragmentation?",
+        "Option A": "Fixed partitioning",
+        "Option B": "Dynamic partitioning",
+        "Option C": "Paging",
+        "Option D": "Segmentation",
+        "Correct Answer": "C",
+        "Explanation": "Paging eliminates external fragmentation by using fixed-size blocks"
+      },
+      {
+        "Subject": "OS",
+        "Question": "What is the purpose of system calls?",
+        "Option A": "Interface between user and kernel",
+        "Option B": "Memory allocation",
+        "Option C": "Process creation",
+        "Option D": "File management",
+        "Correct Answer": "A",
+        "Explanation": "System calls provide interface between user programs and kernel"
+      },
+      {
+        "Subject": "OS",
+        "Question": "Which page replacement algorithm has optimal performance?",
+        "Option A": "FIFO",
+        "Option B": "LRU",
+        "Option C": "Optimal",
+        "Option D": "Random",
+        "Correct Answer": "C",
+        "Explanation": "Optimal page replacement algorithm has best theoretical performance"
+      },
+      {
+        "Subject": "OS",
+        "Question": "What is thrashing in operating systems?",
+        "Option A": "High CPU utilization",
+        "Option B": "Excessive paging activity",
+        "Option C": "Memory overflow",
+        "Option D": "Process deadlock",
+        "Correct Answer": "B",
+        "Explanation": "Thrashing occurs when system spends more time paging than executing"
+      },
+      {
+        "Subject": "OS",
+        "Question": "Which synchronization primitive can cause priority inversion?",
+        "Option A": "Mutex",
+        "Option B": "Semaphore",
+        "Option C": "Monitor",
+        "Option D": "All of the above",
+        "Correct Answer": "D",
+        "Explanation": "All synchronization primitives can potentially cause priority inversion"
+      },
+      {
+        "Subject": "OS",
+        "Question": "What is the main function of memory management unit (MMU)?",
+        "Option A": "Virtual to physical address translation",
+        "Option B": "Memory allocation",
+        "Option C": "Cache management",
+        "Option D": "Process scheduling",
+        "Correct Answer": "A",
+        "Explanation": "MMU translates virtual addresses to physical addresses"
+      },
+      {
+        "Subject": "CN",
+        "Question": "What is the fundamental purpose of a computer network?",
+        "Option A": "Sharing resources",
+        "Option B": "Storing data",
+        "Option C": "Performing calculations",
+        "Option D": "Enhancing security",
+        "Correct Answer": "A",
+        "Explanation": "Computer networks are primarily designed for sharing resources"
+      },
+      {
+        "Subject": "CN",
+        "Question": "Which layer of the OSI model ensures error-free transmission of data?",
+        "Option A": "Physical Layer",
+        "Option B": "Data Link Layer",
+        "Option C": "Network Layer",
+        "Option D": "Transport Layer",
+        "Correct Answer": "B",
+        "Explanation": "Data Link Layer provides error detection and correction"
+      },
+      {
+        "Subject": "CN",
+        "Question": "What protocol is commonly used for transmitting web pages over the internet?",
+        "Option A": "SMTP",
+        "Option B": "FTP",
+        "Option C": "HTTP",
+        "Option D": "SNMP",
+        "Correct Answer": "C",
+        "Explanation": "HTTP (HyperText Transfer Protocol) is used for web pages"
+      },
+      {
+        "Subject": "CN",
+        "Question": "Which device is used to connect different network segments?",
+        "Option A": "Repeater",
+        "Option B": "Router",
+        "Option C": "Bridge",
+        "Option D": "Modem",
+        "Correct Answer": "B",
+        "Explanation": "Router connects different network segments and routes packets"
+      },
+      {
+        "Subject": "CN",
+        "Question": "What type of network covers a large geographical area?",
+        "Option A": "LAN",
+        "Option B": "MAN",
+        "Option C": "WAN",
+        "Option D": "PAN",
+        "Correct Answer": "C",
+        "Explanation": "WAN (Wide Area Network) covers large geographical areas"
+      },
+      {
+        "Subject": "CN",
+        "Question": "Which topology does the Internet resemble?",
+        "Option A": "Ring",
+        "Option B": "Bus",
+        "Option C": "Star",
+        "Option D": "Mesh",
+        "Correct Answer": "D",
+        "Explanation": "Internet has a mesh topology with multiple interconnected paths"
+      },
+      {
+        "Subject": "CN",
+        "Question": "What is the purpose of DNS in computer networks?",
+        "Option A": "Data encryption",
+        "Option B": "Domain name to IP address translation",
+        "Option C": "Network routing",
+        "Option D": "Error detection",
+        "Correct Answer": "B",
+        "Explanation": "DNS translates domain names to IP addresses"
+      }
+    ],
+    "shape": [
+      50,
+      8
+    ],
+    "summary": {
+      "total_rows": 50,
+      "total_columns": 8
+    }
+  },
+  "Coding_Questions": {
+    "columns": [
+      "Problem",
+      "Difficulty",
+      "Description",
+      "Example",
+      "Optimized Solution",
+      "Time Complexity",
+      "Space Complexity",
+      "Tags"
+    ],
+    "rows": [
+      {
+        "Problem": "Product of Array Except Self",
+        "Difficulty": "Medium",
+        "Description": "Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i]. The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer. You must write an algorithm that runs in O(n) time and without using the division operation.",
+        "Example": "Input: nums = [1,2,3,4]\nOutput: [24,12,8,6]\nExplanation: answer[0] = 2*3*4 = 24, answer[1] = 1*3*4 = 12, answer[2] = 1*2*4 = 8, answer[3] = 1*2*3 = 6",
+        "Optimized Solution": "\npublic class Solution {\n    public int[] productExceptSelf(int[] nums) {\n        int n = nums.length;\n        int[] result = new int[n];\n        \n        // First pass: calculate products of all elements to the left\n        int leftProduct = 1;\n        for (int i = 0; i < n; i++) {\n            result[i] = leftProduct;\n            leftProduct *= nums[i];\n        }\n        \n        // Second pass: multiply by products of all elements to the right\n        int rightProduct = 1;\n        for (int i = n - 1; i >= 0; i--) {\n            result[i] *= rightProduct;\n            rightProduct *= nums[i];\n        }\n        \n        return result;\n    }\n}",
+        "Time Complexity": "O(n)",
+        "Space Complexity": "O(1) excluding output array",
+        "Tags": "Array, Prefix Sum"
+      },
+      {
+        "Problem": "Search in Rotated Sorted Array",
+        "Difficulty": "Medium",
+        "Description": "There is an integer array nums sorted in ascending order (with distinct values). Prior to being passed to your function, nums is possibly rotated at an unknown pivot index k. Given the array nums after the possible rotation and an integer target, return the index of target if it is in nums, or -1 if it is not in nums. You must write an algorithm with O(log n) runtime complexity.",
+        "Example": "Input: nums = [4,5,6,7,0,1,2], target = 0\nOutput: 4\nInput: nums = [4,5,6,7,0,1,2], target = 3\nOutput: -1",
+        "Optimized Solution": "\npublic class Solution {\n    public int search(int[] nums, int target) {\n        int left = 0, right = nums.length - 1;\n        \n        while (left < right) {\n            int mid = left + (right - left) / 2;\n            \n            // Check if the left half is sorted\n            if (nums[0] <= nums[mid]) {\n                // Target is in the sorted left half\n                if (nums[0] <= target && target <= nums[mid]) {\n                    right = mid;\n                } else {\n                    left = mid + 1;\n                }\n            } else {\n                // The right half must be sorted\n                // Target is in the sorted right half\n                if (nums[mid] < target && target <= nums[nums.length - 1]) {\n                    left = mid + 1;\n                } else {\n                    right = mid;\n                }\n            }\n        }\n        \n        return (nums[left] == target) ? left : -1;\n    }\n}",
+        "Time Complexity": "O(log n)",
+        "Space Complexity": "O(1)",
+        "Tags": "Array, Binary Search"
+      },
+      {
+        "Problem": "Add Two Numbers",
+        "Difficulty": "Medium",
+        "Description": "You are given two non-empty linked lists representing two non-negative integers. The digits are stored in reverse order, and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list. You may assume the two numbers do not contain any leading zero, except the number 0 itself.",
+        "Example": "Input: l1 = [2,4,3], l2 = [5,6,4]\nOutput: [7,0,8]\nExplanation: 342 + 465 = 807.",
+        "Optimized Solution": "\nclass ListNode {\n    int val;\n    ListNode next;\n    ListNode() {}\n    ListNode(int val) { this.val = val; }\n    ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n}\n\npublic class Solution {\n    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {\n        ListNode dummyHead = new ListNode();\n        ListNode current = dummyHead;\n        int carry = 0;\n        \n        while (l1 != null || l2 != null || carry != 0) {\n            // Get values from current nodes\n            int val1 = (l1 != null) ? l1.val : 0;\n            int val2 = (l2 != null) ? l2.val : 0;\n            \n            // Calculate sum and new carry\n            int total = val1 + val2 + carry;\n            carry = total / 10;\n            int digit = total % 10;\n            \n            // Create new node\n            current.next = new ListNode(digit);\n            current = current.next;\n            \n            // Move to next nodes if they exist\n            l1 = (l1 != null) ? l1.next : null;\n            l2 = (l2 != null) ? l2.next : null;\n        }\n        \n        return dummyHead.next;\n    }\n}",
+        "Time Complexity": "O(max(m, n)) where m, n are lengths of lists",
+        "Space Complexity": "O(max(m, n)) for result list",
+        "Tags": "Linked List, Math"
+      },
+      {
+        "Problem": "Longest Common Subsequence",
+        "Difficulty": "Medium",
+        "Description": "Given two strings text1 and text2, return the length of their longest common subsequence. If there is no common subsequence, return 0. A subsequence is a sequence that can be derived from another sequence by deleting some characters without changing the order of the remaining characters.",
+        "Example": "Input: text1 = \"abcde\", text2 = \"ace\"\nOutput: 3\nExplanation: The longest common subsequence is \"ace\" and its length is 3.",
+        "Optimized Solution": "\npublic class Solution {\n    public int longestCommonSubsequence(String text1, String text2) {\n        int m = text1.length(), n = text2.length();\n        // Create DP table\n        int[][] dp = new int[m + 1][n + 1];\n        \n        for (int i = 1; i <= m; i++) {\n            for (int j = 1; j <= n; j++) {\n                if (text1.charAt(i - 1) == text2.charAt(j - 1)) {\n                    dp[i][j] = dp[i - 1][j - 1] + 1;\n                } else {\n                    dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);\n                }\n            }\n        }\n        \n        return dp[m][n];\n    }\n}",
+        "Time Complexity": "O(m * n)",
+        "Space Complexity": "O(m * n)",
+        "Tags": "Dynamic Programming, String"
+      },
+      {
+        "Problem": "Valid Anagram",
+        "Difficulty": "Easy",
+        "Description": "Given two strings s and t, return true if t is an anagram of s, and false otherwise. An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.",
+        "Example": "Input: s = \"anagram\", t = \"nagaram\"\nOutput: true\nInput: s = \"rat\", t = \"car\"\nOutput: false",
+        "Optimized Solution": "\npublic class Solution {\n    public boolean isAnagram(String s, String t) {\n        if (s.length() != t.length()) {\n            return false;\n        }\n        \n        // Count characters using array (for lowercase letters only)\n        int[] count = new int[26];\n        \n        for (int i = 0; i < s.length(); i++) {\n            count[s.charAt(i) - 'a']++;\n            count[t.charAt(i) - 'a']--;\n        }\n        \n        for (int c : count) {\n            if (c != 0) {\n                return false;\n            }\n        }\n        \n        return true;\n    }\n    \n    // Alternative solution using HashMap for any characters\n    public boolean isAnagramHashMap(String s, String t) {\n        if (s.length() != t.length()) {\n            return false;\n        }\n        \n        Map<Character, Integer> charCount = new HashMap<>();\n        \n        // Count characters in first string\n        for (char c : s.toCharArray()) {\n            charCount.put(c, charCount.getOrDefault(c, 0) + 1);\n        }\n        \n        // Decrement count for second string\n        for (char c : t.toCharArray()) {\n            if (!charCount.containsKey(c)) {\n                return false;\n            }\n            charCount.put(c, charCount.get(c) - 1);\n            if (charCount.get(c) == 0) {\n                charCount.remove(c);\n            }\n        }\n        \n        return charCount.isEmpty();\n    }\n}",
+        "Time Complexity": "O(n)",
+        "Space Complexity": "O(1) for lowercase letters only, O(k) for k unique characters",
+        "Tags": "Hash Table, String, Sorting"
+      },
+      {
+        "Problem": "Valid Palindrome",
+        "Difficulty": "Easy",
+        "Description": "A phrase is a palindrome if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers. Given a string s, return true if it is a palindrome, or false otherwise.",
+        "Example": "Input: s = \"A man, a plan, a canal: Panama\"\nOutput: true\nExplanation: \"amanaplanacanalpanama\" is a palindrome.",
+        "Optimized Solution": "\npublic class Solution {\n    public boolean isPalindrome(String s) {\n        // Two pointer approach\n        int left = 0, right = s.length() - 1;\n        \n        while (left < right) {\n            // Skip non-alphanumeric characters from left\n            while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {\n                left++;\n            }\n            \n            // Skip non-alphanumeric characters from right\n            while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {\n                right--;\n            }\n            \n            // Compare characters (case insensitive)\n            if (Character.toLowerCase(s.charAt(left)) != Character.toLowerCase(s.charAt(right))) {\n                return false;\n            }\n            \n            left++;\n            right--;\n        }\n        \n        return true;\n    }\n    \n    // Alternative solution using string preprocessing\n    public boolean isPalindromeClean(String s) {\n        // Clean string: keep only alphanumeric and convert to lowercase\n        StringBuilder cleaned = new StringBuilder();\n        for (char c : s.toCharArray()) {\n            if (Character.isLetterOrDigit(c)) {\n                cleaned.append(Character.toLowerCase(c));\n            }\n        }\n        \n        String cleanedStr = cleaned.toString();\n        return cleanedStr.equals(new StringBuilder(cleanedStr).reverse().toString());\n    }\n}",
+        "Time Complexity": "O(n)",
+        "Space Complexity": "O(1) for two-pointer, O(n) for preprocessing",
+        "Tags": "Two Pointers, String"
+      },
+      {
+        "Problem": "Reverse Linked List",
+        "Difficulty": "Easy",
+        "Description": "Given the head of a singly linked list, reverse the list, and return the reversed list.",
+        "Example": "Input: head = [1,2,3,4,5]\nOutput: [5,4,3,2,1]",
+        "Optimized Solution": "\nclass ListNode {\n    int val;\n    ListNode next;\n    ListNode() {}\n    ListNode(int val) { this.val = val; }\n    ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n}\n\npublic class Solution {\n    // Iterative approach\n    public ListNode reverseList(ListNode head) {\n        ListNode prev = null;\n        ListNode current = head;\n        \n        while (current != null) {\n            ListNode nextTemp = current.next;\n            current.next = prev;\n            prev = current;\n            current = nextTemp;\n        }\n        \n        return prev;\n    }\n    \n    // Recursive approach\n    public ListNode reverseListRecursive(ListNode head) {\n        if (head == null || head.next == null) {\n            return head;\n        }\n        \n        ListNode reversedHead = reverseListRecursive(head.next);\n        head.next.next = head;\n        head.next = null;\n        \n        return reversedHead;\n    }\n}",
+        "Time Complexity": "O(n)",
+        "Space Complexity": "O(1) iterative, O(n) recursive",
+        "Tags": "Linked List, Recursion"
+      },
+      {
+        "Problem": "Binary Search",
+        "Difficulty": "Easy",
+        "Description": "Given an array of integers nums which is sorted in ascending order, and an integer target, write a function to search target in nums. If target exists, then return its index. Otherwise, return -1. You must write an algorithm with O(log n) runtime complexity.",
+        "Example": "Input: nums = [-1,0,3,5,9,12], target = 9\nOutput: 4\nExplanation: 9 exists in nums and its index is 4",
+        "Optimized Solution": "\npublic class Solution {\n    public int search(int[] nums, int target) {\n        int left = 0, right = nums.length - 1;\n        \n        while (left <= right) {\n            int mid = left + (right - left) / 2; // Avoid overflow\n            \n            if (nums[mid] == target) {\n                return mid;\n            } else if (nums[mid] < target) {\n                left = mid + 1;\n            } else {\n                right = mid - 1;\n            }\n        }\n        \n        return -1;\n    }\n    \n    // Recursive approach\n    public int searchRecursive(int[] nums, int target) {\n        return binarySearchHelper(nums, target, 0, nums.length - 1);\n    }\n    \n    private int binarySearchHelper(int[] nums, int target, int left, int right) {\n        if (left > right) {\n            return -1;\n        }\n        \n        int mid = left + (right - left) / 2;\n        \n        if (nums[mid] == target) {\n            return mid;\n        } else if (nums[mid] < target) {\n            return binarySearchHelper(nums, target, mid + 1, right);\n        } else {\n            return binarySearchHelper(nums, target, left, mid - 1);\n        }\n    }\n}",
+        "Time Complexity": "O(log n)",
+        "Space Complexity": "O(1) iterative, O(log n) recursive",
+        "Tags": "Array, Binary Search"
+      },
+      {
+        "Problem": "Bubble Sort Implementation",
+        "Difficulty": "Easy",
+        "Description": "Implement bubble sort algorithm. Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping the adjacent elements if they are in the wrong order.",
+        "Example": "Input: [64, 34, 25, 12, 22, 11, 90]\nOutput: [11, 12, 22, 25, 34, 64, 90]",
+        "Optimized Solution": "\npublic class Solution {\n    public int[] bubbleSort(int[] arr) {\n        int n = arr.length;\n        \n        // Traverse through all array elements\n        for (int i = 0; i < n; i++) {\n            // Flag to optimize - if no swapping occurs, array is sorted\n            boolean swapped = false;\n            \n            // Last i elements are already in place\n            for (int j = 0; j < n - i - 1; j++) {\n                // Swap if the element found is greater than the next element\n                if (arr[j] > arr[j + 1]) {\n                    // Swap elements\n                    int temp = arr[j];\n                    arr[j] = arr[j + 1];\n                    arr[j + 1] = temp;\n                    swapped = true;\n                }\n            }\n            \n            // If no two elements were swapped, array is sorted\n            if (!swapped) {\n                break;\n            }\n        }\n        \n        return arr;\n    }\n    \n    // Basic version without optimization\n    public int[] bubbleSortBasic(int[] arr) {\n        int n = arr.length;\n        \n        for (int i = 0; i < n; i++) {\n            for (int j = 0; j < n - i - 1; j++) {\n                if (arr[j] > arr[j + 1]) {\n                    int temp = arr[j];\n                    arr[j] = arr[j + 1];\n                    arr[j + 1] = temp;\n                }\n            }\n        }\n        \n        return arr;\n    }\n    \n    // Method to print array\n    public void printArray(int[] arr) {\n        for (int value : arr) {\n            System.out.print(value + \" \");\n        }\n        System.out.println();\n    }\n}",
+        "Time Complexity": "O(n²) worst/average case, O(n) best case with optimization",
+        "Space Complexity": "O(1)",
+        "Tags": "Array, Sorting"
+      },
+      {
+        "Problem": "Alphabet Triangle Pattern",
+        "Difficulty": "Easy",
+        "Description": "Print an alphabet triangle pattern where each row contains alphabets starting from A.",
+        "Example": "For n = 4:\nA\nAB\nABC\nABCD",
+        "Optimized Solution": "\npublic class Solution {\n    public void printAlphabetTriangle(int n) {\n        for (int i = 1; i <= n; i++) {\n            for (int j = 0; j < i; j++) {\n                System.out.print((char)('A' + j));\n            }\n            System.out.println();\n        }\n    }\n    \n    public void printAlphabetTrianglePattern2(int n) {\n        // Alternative pattern: A, AB, ABC, ABCD\n        for (int i = 1; i <= n; i++) {\n            StringBuilder pattern = new StringBuilder();\n            for (int j = 0; j < i; j++) {\n                pattern.append((char)('A' + j));\n            }\n            System.out.println(pattern);\n        }\n    }\n    \n    public void printNumberTriangle(int n) {\n        // Number triangle pattern\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= i; j++) {\n                System.out.print(j);\n            }\n            System.out.println();\n        }\n    }\n    \n    public void printStarTriangle(int n) {\n        // Star triangle pattern\n        for (int i = 1; i <= n; i++) {\n            for (int j = 0; j < i; j++) {\n                System.out.print(\"*\");\n            }\n            System.out.println();\n        }\n    }\n    \n    // Main method to test\n    public static void main(String[] args) {\n        Solution solution = new Solution();\n        \n        System.out.println(\"Alphabet Triangle (n=4):\");\n        solution.printAlphabetTriangle(4);\n        \n        System.out.println(\"\\nNumber Triangle (n=4):\");\n        solution.printNumberTriangle(4);\n        \n        System.out.println(\"\\nStar Triangle (n=4):\");\n        solution.printStarTriangle(4);\n    }\n}",
+        "Time Complexity": "O(n²)",
+        "Space Complexity": "O(1)",
+        "Tags": "Pattern, Loops"
+      }
+    ],
+    "shape": [
+      10,
+      8
+    ],
+    "summary": {
+      "total_rows": 10,
+      "total_columns": 8
+    }
+  },
+  "Exam_Summary": {
+    "columns": [
+      "Section",
+      "Count",
+      "Total_Time_Suggested",
+      "Difficulty"
+    ],
+    "rows": [
+      {
+        "Section": "Java MCQs",
+        "Count": 15,
+        "Total_Time_Suggested": "30 min",
+        "Difficulty": "Easy-Medium"
+      },
+      {
+        "Section": "MySQL MCQs",
+        "Count": 10,
+        "Total_Time_Suggested": "20 min",
+        "Difficulty": "Easy-Medium"
+      },
+      {
+        "Section": "DSA MCQs",
+        "Count": 10,
+        "Total_Time_Suggested": "20 min",
+        "Difficulty": "Medium-Hard"
+      },
+      {
+        "Section": "OS MCQs",
+        "Count": 8,
+        "Total_Time_Suggested": "16 min",
+        "Difficulty": "Medium-Hard"
+      },
+      {
+        "Section": "CN MCQs",
+        "Count": 7,
+        "Total_Time_Suggested": "14 min",
+        "Difficulty": "Easy-Medium"
+      },
+      {
+        "Section": "Coding Questions (Easy)",
+        "Count": 6,
+        "Total_Time_Suggested": "30 min",
+        "Difficulty": "Easy"
+      },
+      {
+        "Section": "Coding Questions (Medium)",
+        "Count": 4,
+        "Total_Time_Suggested": "50 min",
+        "Difficulty": "Medium"
+      }
+    ],
+    "shape": [
+      7,
+      4
+    ],
+    "summary": {
+      "total_rows": 7,
+      "total_columns": 4
+    }
+  },
+  "Study_Plan": {
+    "columns": [
+      "Day",
+      "Focus_Area",
+      "Time_Allocation",
+      "Key_Topics"
+    ],
+    "rows": [
+      {
+        "Day": "Day 1",
+        "Focus_Area": "Java Fundamentals + Easy Coding",
+        "Time_Allocation": "3 hours",
+        "Key_Topics": "OOP, Collections, Exception Handling, Basic Algorithms"
+      },
+      {
+        "Day": "Day 2",
+        "Focus_Area": "MySQL + Database Concepts",
+        "Time_Allocation": "2.5 hours",
+        "Key_Topics": "SQL Queries, Joins, Transactions, Normalization"
+      },
+      {
+        "Day": "Day 3",
+        "Focus_Area": "DSA (Arrays, Searching, Sorting)",
+        "Time_Allocation": "3.5 hours",
+        "Key_Topics": "Binary Search, Sorting Algorithms, Time Complexity"
+      },
+      {
+        "Day": "Day 4",
+        "Focus_Area": "Operating Systems Concepts",
+        "Time_Allocation": "2.5 hours",
+        "Key_Topics": "Process Scheduling, Memory Management, Deadlocks"
+      },
+      {
+        "Day": "Day 5",
+        "Focus_Area": "Computer Networks + Medium Coding",
+        "Time_Allocation": "3 hours",
+        "Key_Topics": "OSI Model, TCP/IP, Routing, Complex Problem Solving"
+      },
+      {
+        "Day": "Day 6",
+        "Focus_Area": "Mixed Practice Test",
+        "Time_Allocation": "4 hours",
+        "Key_Topics": "Full Mock Test with Time Constraints"
+      },
+      {
+        "Day": "Day 7",
+        "Focus_Area": "Revision + Hard Problems",
+        "Time_Allocation": "3 hours",
+        "Key_Topics": "Review Mistakes, Practice Hard Problems"
+      },
+      {
+        "Day": "Exam Day",
+        "Focus_Area": "Final Review",
+        "Time_Allocation": "1 hour",
+        "Key_Topics": "Quick Revision of Formulas and Key Concepts"
+      }
+    ],
+    "shape": [
+      8,
+      4
+    ],
+    "summary": {
+      "total_rows": 8,
+      "total_columns": 4
+    }
+  },
+  "Cheat_Sheet": {
+    "columns": [
+      "Category",
+      "Concept",
+      "Details"
+    ],
+    "rows": [
+      {
+        "Category": "Java",
+        "Concept": "Access Modifiers",
+        "Details": "private < default < protected < public"
+      },
+      {
+        "Category": "Java",
+        "Concept": "Wrapper Classes",
+        "Details": "int->Integer, char->Character, boolean->Boolean"
+      },
+      {
+        "Category": "Java",
+        "Concept": "String Methods",
+        "Details": "length(), charAt(), substring(), indexOf(), equals()"
+      },
+      {
+        "Category": "Java",
+        "Concept": "Collections",
+        "Details": "List(ArrayList,LinkedList), Set(HashSet,TreeSet), Map(HashMap,TreeMap)"
+      },
+      {
+        "Category": "Java",
+        "Concept": "Exception Hierarchy",
+        "Details": "Throwable -> Exception -> RuntimeException"
+      },
+      {
+        "Category": "MySQL",
+        "Concept": "SQL Operations",
+        "Details": "SELECT, INSERT, UPDATE, DELETE"
+      },
+      {
+        "Category": "MySQL",
+        "Concept": "Joins",
+        "Details": "INNER, LEFT, RIGHT, FULL OUTER JOIN"
+      },
+      {
+        "Category": "MySQL",
+        "Concept": "Aggregate Functions",
+        "Details": "COUNT(), SUM(), AVG(), MAX(), MIN()"
+      },
+      {
+        "Category": "MySQL",
+        "Concept": "Constraints",
+        "Details": "PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, CHECK"
+      },
+      {
+        "Category": "MySQL",
+        "Concept": "Data Types",
+        "Details": "INT, VARCHAR, CHAR, DATE, DATETIME, BOOLEAN"
+      },
+      {
+        "Category": "DSA",
+        "Concept": "Time Complexities",
+        "Details": "O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2^n)"
+      },
+      {
+        "Category": "DSA",
+        "Concept": "Sorting Algorithms",
+        "Details": "Bubble O(n²), Merge O(n log n), Quick O(n log n) avg"
+      },
+      {
+        "Category": "DSA",
+        "Concept": "Search Algorithms",
+        "Details": "Linear O(n), Binary O(log n)"
+      },
+      {
+        "Category": "DSA",
+        "Concept": "Data Structures",
+        "Details": "Array, Stack, Queue, LinkedList, Tree, Graph, Hash Table"
+      },
+      {
+        "Category": "DSA",
+        "Concept": "Tree Traversals",
+        "Details": "Inorder (L-Root-R), Preorder (Root-L-R), Postorder (L-R-Root)"
+      },
+      {
+        "Category": "OS",
+        "Concept": "Process States",
+        "Details": "New, Ready, Running, Waiting, Terminated"
+      },
+      {
+        "Category": "OS",
+        "Concept": "Scheduling Algorithms",
+        "Details": "FCFS, SJF, RR, Priority, SRTF"
+      },
+      {
+        "Category": "OS",
+        "Concept": "Memory Management",
+        "Details": "Paging, Segmentation, Virtual Memory"
+      },
+      {
+        "Category": "OS",
+        "Concept": "Deadlock Conditions",
+        "Details": "Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait"
+      },
+      {
+        "Category": "OS",
+        "Concept": "Page Replacement",
+        "Details": "FIFO, LRU, Optimal, LFU"
+      },
+      {
+        "Category": "CN",
+        "Concept": "OSI Layers",
+        "Details": "Physical, Data Link, Network, Transport, Session, Presentation, Application"
+      },
+      {
+        "Category": "CN",
+        "Concept": "TCP vs UDP",
+        "Details": "TCP: Reliable, Connection-oriented; UDP: Fast, Connectionless"
+      },
+      {
+        "Category": "CN",
+        "Concept": "IP Classes",
+        "Details": "Class A: 1-126, Class B: 128-191, Class C: 192-223"
+      },
+      {
+        "Category": "CN",
+        "Concept": "Protocols",
+        "Details": "HTTP(80), HTTPS(443), FTP(21), SSH(22), Telnet(23)"
+      },
+      {
+        "Category": "CN",
+        "Concept": "Network Devices",
+        "Details": "Hub, Switch, Router, Gateway, Bridge"
+      }
+    ],
+    "shape": [
+      25,
+      3
+    ],
+    "summary": {
+      "total_rows": 25,
+      "total_columns": 3
+    }
+  },
+  "Key_Algorithms": {
+    "columns": [
+      "Algorithm",
+      "Time Complexity",
+      "Space Complexity",
+      "Pseudocode",
+      "Use Case"
+    ],
+    "rows": [
+      {
+        "Algorithm": "Binary Search",
+        "Time Complexity": "O(log n)",
+        "Space Complexity": "O(1)",
+        "Pseudocode": "left=0, right=n-1; while left<=right: mid=(left+right)/2; if arr[mid]==target return mid; elif arr[mid]<target: left=mid+1; else: right=mid-1; return -1",
+        "Use Case": "Search in sorted array"
+      },
+      {
+        "Algorithm": "Merge Sort",
+        "Time Complexity": "O(n log n)",
+        "Space Complexity": "O(n)",
+        "Pseudocode": "if left>=right return; mid=(left+right)/2; mergeSort(arr,left,mid); mergeSort(arr,mid+1,right); merge(arr,left,mid,right)",
+        "Use Case": "Stable sorting, guaranteed O(n log n)"
+      },
+      {
+        "Algorithm": "Quick Sort",
+        "Time Complexity": "O(n log n) avg, O(n²) worst",
+        "Space Complexity": "O(log n)",
+        "Pseudocode": "if left>=right return; pivot=partition(arr,left,right); quickSort(arr,left,pivot-1); quickSort(arr,pivot+1,right)",
+        "Use Case": "In-place sorting, average case efficient"
+      },
+      {
+        "Algorithm": "BFS",
+        "Time Complexity": "O(V + E)",
+        "Space Complexity": "O(V)",
+        "Pseudocode": "queue=[start]; visited=set(); while queue: node=queue.pop(0); if node in visited continue; visited.add(node); queue.extend(neighbors)",
+        "Use Case": "Shortest path in unweighted graph"
+      },
+      {
+        "Algorithm": "DFS",
+        "Time Complexity": "O(V + E)",
+        "Space Complexity": "O(V)",
+        "Pseudocode": "def dfs(node,visited): if node in visited return; visited.add(node); for neighbor in neighbors: dfs(neighbor,visited)",
+        "Use Case": "Topological sort, cycle detection"
+      }
+    ],
+    "shape": [
+      5,
+      5
+    ],
+    "summary": {
+      "total_rows": 5,
+      "total_columns": 5
+    }
+  },
+  "Practice_Schedule": {
+    "columns": [
+      "Day",
+      "Time_Duration",
+      "MCQ_Focus",
+      "Coding_Focus"
+    ],
+    "rows": [
+      {
+        "Day": "Today",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "Java (Q1-8) + MySQL (Q1-5)",
+        "Coding_Focus": "Easy problems (Anagram, Palindrome)"
+      },
+      {
+        "Day": "Tomorrow",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "Java (Q9-15) + DSA (Q1-5)",
+        "Coding_Focus": "Binary Search + Reverse Linked List"
+      },
+      {
+        "Day": "Day 3",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "DSA (Q6-10) + OS (Q1-4)",
+        "Coding_Focus": "Product Array + Add Two Numbers"
+      },
+      {
+        "Day": "Day 4",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "OS (Q5-8) + CN (Q1-4)",
+        "Coding_Focus": "Search Rotated Array + LCS"
+      },
+      {
+        "Day": "Day 5",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "CN (Q5-7) + Mixed Review",
+        "Coding_Focus": "Sorting algorithms + Patterns"
+      },
+      {
+        "Day": "Day 6",
+        "Time_Duration": "Morning (2 hrs)",
+        "MCQ_Focus": "Full Mock Test (50 MCQs)",
+        "Coding_Focus": "Full Mock Test (5 problems)"
+      },
+      {
+        "Day": "Exam Day",
+        "Time_Duration": "Morning (1 hr)",
+        "MCQ_Focus": "Quick revision",
+        "Coding_Focus": "Review solutions"
+      }
+    ],
+    "shape": [
+      7,
+      4
+    ],
+    "summary": {
+      "total_rows": 7,
+      "total_columns": 4
+    }
+  }
+}

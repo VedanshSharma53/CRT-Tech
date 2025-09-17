@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRT Exam Preparation Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><i class="fas fa-graduation-cap"></i> CRT Study Reference</h1>
+            <p style="text-align: center; margin-top: 10px; color: rgba(255,255,255,0.9);">Questions, Answers, Explanations & Java Solutions</p>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <div class="container">
+            <button class="tab-btn active" onclick="switchTab('questions')">
+                <i class="fas fa-question-circle"></i> MCQ Questions
+            </button>
+            <button class="tab-btn" onclick="switchTab('coding')">
+                <i class="fas fa-code"></i> Java Solutions
+            </button>
+            <button class="tab-btn" onclick="switchTab('cheatsheet')">
+                <i class="fas fa-file-alt"></i> Quick Reference
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- MCQ Questions Section -->
+            <div id="questions-section" class="content-section active">
+                <div class="section-header">
+                    <h2>MCQ Questions with Answers</h2>
+                    <div class="filters">
+                        <select id="subjectFilter" onchange="filterQuestions()">
+                            <option value="all">All Subjects</option>
+                        </select>
+                        <input type="text" id="searchBox" placeholder="Search questions..." onkeyup="searchQuestions()" style="padding: 8px 15px; border: 2px solid #ddd; border-radius: 8px; margin-left: 10px;">
+                    </div>
+                </div>
+                <div id="questionsContainer" class="questions-grid"></div>
+            </div>
+
+            <!-- Java Solutions Section -->
+            <div id="coding-section" class="content-section">
+                <div class="section-header">
+                    <h2>Java Coding Solutions</h2>
+                    <div class="filters">
+                        <select id="difficultyFilter" onchange="filterCodingProblems()">
+                            <option value="all">All Difficulty</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="codingProblemsContainer" class="coding-grid"></div>
+            </div>
+
+            <!-- Cheat Sheet Section -->
+            <div id="cheatsheet-section" class="content-section">
+                <div class="section-header">
+                    <h2>Quick Reference Cheat Sheet</h2>
+                    <div class="filters">
+                        <select id="categoryFilter" onchange="filterCheatSheet()">
+                            <option value="all">All Categories</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="cheatsheetContainer" class="cheatsheet-grid"></div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 CRT Study Reference. Study smart, ace your exam!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
